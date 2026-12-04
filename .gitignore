@@ -1,0 +1,5 @@
+# Runtime data and secrets never belong in git
+*.dat
+*.env
+*.bak
+*.log
